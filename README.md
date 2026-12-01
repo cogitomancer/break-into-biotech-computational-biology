@@ -36,6 +36,7 @@ Technical Stack
 - Programming & Visualization: Python, Bash, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, Google Colab
   
 Research Interests
+
 Computational biology, applied artificial intelligence, genomics, biological representation learning, biosecurity, and data-driven biological research.
 
 Acknowledgments
