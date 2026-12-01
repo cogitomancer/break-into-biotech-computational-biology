@@ -9,6 +9,7 @@ This repository connects molecular biology and sequencing technologies with comp
 Project 01: [16S rRNA V4 Microbiome Analysis & Phylogenetics](./01-microbiome-analysis/)	
 Scientific focus: Microbial community composition, diversity, and evolutionary relationships	
 Technologies: QIIME 2, DADA2, MAFFT, FastTree, Empress
+
 Project 02: [Single-Cell Transcriptomics & Geneformer](./02-single-cell-transcriptomics/)	
 Scientific Focus: Gene expression, immune cell annotation, and few-shot classification	
 Technologies: Scanpy, AnnData, Geneformer, PyTorch, scikit-learn
