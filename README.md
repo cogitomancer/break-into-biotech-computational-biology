@@ -15,6 +15,7 @@ Scientific Focus: Gene expression, immune cell annotation, and few-shot classifi
 Technologies: Scanpy, AnnData, Geneformer, PyTorch, scikit-learn
 
 Areas of Exploration
+
 Microbial Genomics & Ecology
 - 16S rRNA V4 amplicon sequencing and FASTQ processing
 - Amplicon sequence variant (ASV) identification and taxonomic classification
